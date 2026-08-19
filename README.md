@@ -92,3 +92,4 @@ For Spring Boot, backend should configure CORS mappings to allow:
 - `GET /destinations` may return string values or objects; the UI handles both.
 - `GET /trips` returns an array.
 - Trip IDs and activity IDs are provided by backend and used as render keys where applicable.
+# ness-module2-react-case-study-main
